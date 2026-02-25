@@ -21,6 +21,7 @@ include("../koneksi.php");
 <table border="1">
     <thead>
         <tr>
+            <th>Kode Transaksi</th>
             <th>Kode Barang</th>
             <th>Nama Barang</th>
             <th>Harga</th>

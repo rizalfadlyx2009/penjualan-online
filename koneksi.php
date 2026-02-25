@@ -3,7 +3,7 @@
 $server ="localhost";
 $user = "root";
 $password ="";
-$database ="penjualan_online";
+$database ="penjualan_fadli";
 
 $db = mysqli_connect($server, $user, $password, $database);
 

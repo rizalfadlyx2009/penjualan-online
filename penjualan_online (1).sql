@@ -26,6 +26,7 @@ SET time_zone = "+00:00";
 --
 -- Table structure for table `barang`
 --
+USE penjualan_fadli;
 
 CREATE TABLE `barang` (
   `kode_brg` varchar(6) NOT NULL,
